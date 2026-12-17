@@ -1,0 +1,24 @@
+includes:
+    - phpstan-baseline.neon
+
+parameters:
+    level: 5
+    paths:
+        - src
+        - database
+    tmpDir: build/phpstan
+    checkOctaneCompatibility: true
+    checkModelProperties: true
+    ignoreErrors:
+        -
+            identifier: argument.type
+            message: '#expects view-string#'
+            reportUnmatched: false
+        -
+            identifier: property.defaultValue
+            message: '#view-string#'
+            reportUnmatched: false
+        -
+            identifier: larastan.relationExistence
+            message: '#Relation ''integrations'' is not found in FilaForms\\Core\\Models\\Form model#'
+            reportUnmatched: false

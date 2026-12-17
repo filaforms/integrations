@@ -1,0 +1,7 @@
+{
+    "error": "Unprocessable Entity",
+    "message": "Invalid payload format",
+    "errors": {
+        "data": ["The data field is required"]
+    }
+}
